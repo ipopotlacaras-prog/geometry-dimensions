@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Geometry Dimensions: combate geométrico entre dimensiones." />
+    <title>Geometry Dimensions | Combate dimensional</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;600;700;800&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#inicio">Saltar al contenido</a>
+    <header class="site-header">
+      <a class="brand" href="#inicio" aria-label="Geometry Dimensions, inicio">
+        <span class="brand-mark" aria-hidden="true">◇</span>
+        <span>GEOMETRY<br /><b>DIMENSIONS</b></span>
+      </a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav">MENÚ <span>☰</span></button>
+      <nav id="main-nav" class="main-nav" aria-label="Navegación principal">
+        <a class="active" href="#inicio">Inicio</a>
+        <a href="#juego">El juego</a>
+        <a href="#dimensiones">Dimensiones</a>
+        <a href="#descargas">Descargas</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+    </header>
+
+    <main id="inicio">
+      <section class="hero">
+        <div class="hero-grid" aria-hidden="true"></div>
+        <div class="hero-content">
+          <p class="eyebrow">UNIVERSIDAD TRES CULTURAS · PROYECTO 2026</p>
+          <img class="game-logo" src="assets/game-logo.png" alt="Logo de Geometry Dimensions" />
+          <p class="hero-copy">Un combate estratégico donde cada dimensión es una nueva forma de sobrevivir.</p>
+          <div class="hero-actions">
+            <a class="button primary" href="#descargas">DESCARGAR EL JUEGO <span>↓</span></a>
+            <a class="button ghost" href="#trailer">VER VIDEO <span>▶</span></a>
+          </div>
+        </div>
+        <div class="dimension-orbit" aria-hidden="true">
+          <i class="shape one"></i><i class="shape two"></i><i class="shape three"></i><i class="shape four"></i>
+        </div>
+        <p class="scroll-cue">DESPLÁZATE PARA EXPLORAR <span>↓</span></p>
+      </section>
+
+      <section id="juego" class="section intro-section">
+        <div class="section-heading">
+          <p class="eyebrow">01 · EL CONCEPTO</p>
+          <h1>DOMINA LA <em>DESIGUALDAD</em><br />DIMENSIONAL</h1>
+        </div>
+        <div class="intro-copy">
+          <p>En <strong>Geometry Dimensions</strong> encarnas a una entidad geométrica de N dimensiones. Para avanzar, tendrás que vencer a un enemigo de una dimensión superior: N+1.</p>
+          <p>Esquiva, salta entre plataformas y dispara mini-versiones de tu propia figura geométrica en una arena 2D de neón.</p>
+          <div class="stat-row">
+            <div><b>1 VS 1</b><span>Arena estratégica</span></div>
+            <div><b>1D → 8D</b><span>Progresión dimensional</span></div>
+            <div><b>GALAGA</b><span>Disparo geométrico</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="trailer" class="section trailer-section">
+        <div class="section-heading centered">
+          <p class="eyebrow">02 · TRANSMISIÓN ENTRANTE</p>
+          <h2>OBSERVA EL <em>COMBATE</em></h2>
+        </div>
+        <div class="video-frame">
+          <video controls preload="metadata" poster="assets/escenario-nivel-3.png">
+            <source src="assets/geometry-dimensions-trailer.mp4" type="video/mp4" />
+            Tu navegador no puede reproducir este video.
+          </video>
+        </div>
+      </section>
+
+      <section id="dimensiones" class="section dimensions-section">
+        <div class="section-heading">
+          <p class="eyebrow">03 · ESCENARIOS PRINCIPALES</p>
+          <h2>LA ARENA EVOLUCIONA<br />CON CADA <em>DIMENSIÓN</em></h2>
+        </div>
+        <div class="level-tabs" role="tablist" aria-label="Escenarios del juego">
+          <button class="tab is-selected" role="tab" aria-selected="true" aria-controls="level-panel-0" id="level-tab-0" data-level="0">TUTORIAL</button>
+          <button class="tab" role="tab" aria-selected="false" aria-controls="level-panel-1" id="level-tab-1" data-level="1">NIVEL 1</button>
+          <button class="tab" role="tab" aria-selected="false" aria-controls="level-panel-2" id="level-tab-2" data-level="2">NIVEL 2</button>
+          <button class="tab" role="tab" aria-selected="false" aria-controls="level-panel-3" id="level-tab-3" data-level="3">NIVEL 3</button>
+        </div>
+        <article class="level-showcase" id="level-panel-0" role="tabpanel" aria-labelledby="level-tab-0">
+          <img src="assets/escenario-tutorial.png" alt="Arena del tutorial: jugador 1D frente a enemigo 1D" />
+          <div class="level-copy"><span class="level-index">00</span><h3>Tutorial: 1D vs 1D</h3><p>Una arena de iniciación para dominar el desplazamiento, el salto y el disparo Galaga con la entidad punto/línea.</p></div>
+        </article>
+        <article class="level-showcase" id="level-panel-1" role="tabpanel" aria-labelledby="level-tab-1" hidden>
+          <img src="assets/escenario-nivel-1.png" alt="Arena del nivel 1: jugador 1D frente a enemigo 2D" />
+          <div class="level-copy"><span class="level-index">01</span><h3>1D vs 2D</h3><p>La línea cyan combate contra un polígono verde esmeralda. El primer salto dimensional aumenta la resistencia y los patrones de ataque del rival.</p></div>
+        </article>
+        <article class="level-showcase" id="level-panel-2" role="tabpanel" aria-labelledby="level-tab-2" hidden>
+          <img src="assets/escenario-nivel-2.png" alt="Arena del nivel 2: jugador 2D frente a enemigo 3D" />
+          <div class="level-copy"><span class="level-index">02</span><h3>2D vs 3D</h3><p>Controla el polígono 2D y enfréntate a un cubo 3D. Sus proyectiles volumétricos convierten las plataformas en una ruta táctica de supervivencia.</p></div>
+        </article>
+        <article class="level-showcase" id="level-panel-3" role="tabpanel" aria-labelledby="level-tab-3" hidden>
+          <img src="assets/escenario-nivel-3.png" alt="Arena del nivel 3: jugador 3D frente a enemigo 4D" />
+          <div class="level-copy"><span class="level-index">03</span><h3>3D vs 4D</h3><p>El cubo amarillo entra a la arena contra un teseracto naranja. La proyección hiperdimensional exige precisión y movilidad constante.</p></div>
+        </article>
+      </section>
+
+      <section class="section mechanics-section">
+        <div class="mechanics-art"><img src="assets/mecanicas-geometry-dimensions.png" alt="Diagrama de mecánicas de Geometry Dimensions" /></div>
+        <div class="mechanics-copy">
+          <p class="eyebrow">04 · MECÁNICAS</p>
+          <h2>CONVIERTE TU<br /><em>FORMA</em> EN ATAQUE</h2>
+          <ul>
+            <li><b>Disparo Galaga.</b> Lanza mini-versiones escaladas de tu entidad geométrica.</li>
+            <li><b>Combate desigual.</b> El enemigo pertenece a una dimensión superior y posee más salud.</li>
+            <li><b>Generación neón.</b> Figuras y escenarios creados procedimentalmente en tiempo real.</li>
+            <li><b>Progreso automático.</b> Cada victoria desbloquea la siguiente dimensión.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section controls-section">
+        <div class="section-heading centered"><p class="eyebrow">05 · PREPÁRATE PARA LA ARENA</p><h2>CONTROLES E <em>INSTRUCCIONES</em></h2></div>
+        <div class="controls-grid">
+          <div class="control-card"><kbd>A</kbd><kbd>D</kbd><p>MOVERSE</p><span>También usa las flechas izquierda y derecha.</span></div>
+          <div class="control-card"><kbd>W</kbd><kbd>ESPACIO</kbd><p>SALTAR</p><span>Salta hacia las plataformas elevadas.</span></div>
+          <div class="control-card"><kbd>J</kbd><kbd>Z</kbd><p>DISPARAR</p><span>O usa el clic izquierdo del mouse.</span></div>
+          <div class="control-card"><kbd>ESC</kbd><p>PAUSA</p><span>Abre el menú de pausa y configuración.</span></div>
+        </div>
+      </section>
+
+      <section id="descargas" class="section download-section">
+        <div class="section-heading centered"><p class="eyebrow">06 · ACCESO A LA MISIÓN</p><h2>ELIGE TU <em>PLATAFORMA</em></h2><p class="download-lead">Descarga, descomprime y entra a la arena dimensional.</p></div>
+        <div class="download-grid">
+          <article class="download-card windows"><span class="platform-icon">⊞</span><h3>WINDOWS</h3><p>Windows 10 / 11 · 64 bits</p><a class="button primary" href="downloads/Geometry-Dimensions-Windows.zip" download>DESCARGAR PARA WINDOWS <span>↓</span></a><small>Descomprime el ZIP y abre <b>Geometry Dimensions.exe</b>.</small></article>
+          <article class="download-card mac"><span class="platform-icon">⌘</span><h3>macOS</h3><p>Aplicación externa para macOS</p><a class="button primary amber" href="downloads/Geometry-Dimensions-macOS.zip" download>DESCARGAR PARA macOS <span>↓</span></a><small>Descomprime el ZIP y abre la app. Si macOS la bloquea, usa clic derecho → Abrir.</small></article>
+        </div>
+      </section>
+
+      <section class="section details-section">
+        <div><p class="eyebrow">07 · ARCHIVO DEL JUEGO</p><h2>INFORMACIÓN DE<br /><em>MISIÓN</em></h2></div>
+        <dl>
+          <div><dt>Historia</dt><dd>Una entidad geométrica atraviesa dimensiones cada vez más complejas en un combate por superar lo imposible.</dd></div>
+          <div><dt>Creación</dt><dd>2026 · Carlos Maximiliano González Mendoza · Universidad Tres Culturas.</dd></div>
+          <div><dt>Sistemas</dt><dd>Windows 10/11 (64 bits) y macOS.</dd></div>
+          <div><dt>Misión</dt><dd>Transformar conceptos geométricos y dimensionales en una experiencia de combate clara, desafiante y memorable.</dd></div>
+          <div><dt>Visión</dt><dd>Demostrar que la programación, las matemáticas y el diseño interactivo pueden converger en un videojuego educativo y visualmente distintivo.</dd></div>
+        </dl>
+      </section>
+    </main>
+
+    <footer id="contacto" class="site-footer">
+      <div><a class="brand footer-brand" href="#inicio"><span class="brand-mark">◇</span><span>GEOMETRY<br /><b>DIMENSIONS</b></span></a><p>Combate geométrico a través de las dimensiones.</p></div>
+      <div><p class="eyebrow">CONTACTO</p><a class="email" href="mailto:c.gonzalez.m984@edu.utc.mx">c.gonzalez.m984@edu.utc.mx</a></div>
+      <div class="footer-meta"><span>© 2026 Carlos Maximiliano González Mendoza</span><span>Hecho con Unity · C#</span></div>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>
